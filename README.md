@@ -27,6 +27,7 @@ Part 5  Projects .................... 27          build your own programs
 6. [The curriculum](#6-the-curriculum)
 7. [Repository layout](#7-repository-layout)
 8. [For maintainers and contributors](#8-for-maintainers-and-contributors)
+9. [License](#9-license)
 
 ---
 
@@ -306,5 +307,20 @@ C_Learning/
 - In Claude Code, the `curriculum-maintainer` subagent knows these rules.
 
 Issues and pull requests are welcome: typos, clearer explanations, new exercises, better links, translations.
+
+---
+
+## 9. License
+
+© 2026 Rui Salabert ([HardbitCoded](https://github.com/HardbitCoded)). Free to use, share and adapt, as long as you **credit the author**.
+
+| What | License |
+|------|---------|
+| **Lessons and written content**: Markdown files (module READMEs, answer keys, `AGENTS.md`, `RESOURCES.md`, `docs/`) | [CC BY 4.0](LICENSE-CC-BY-4.0) |
+| **Code**: `.c`/`.h` files, solutions, tests, `tools/`, Makefiles, configuration | [MIT](LICENSE) |
+
+Attribution example: *"Based on [C_Learning](https://github.com/HardbitCoded/C_Learning) by Rui Salabert (HardbitCoded), licensed under CC BY 4.0."* Linked resources (books, videos, websites) belong to their own authors and are not covered by these licenses.
+
+---
 
 Happy learning, and remember: every expert was once a beginner who didn't give up. 🚀
