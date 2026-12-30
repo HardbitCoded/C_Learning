@@ -19,14 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
--------------------------------------------------------------------------------
-Scope: this MIT License covers the CODE in this repository: all .c and .h
-files (exercise starters and reference solutions), Makefiles, the tools/
-scripts, test files under tests/, and configuration files.
-
-The LESSONS and other written content (Markdown files such as the module
-READMEs, AGENTS.md, RESOURCES.md, docs/, and the Part 1 answer keys) are
-licensed under the Creative Commons Attribution 4.0 International License
-(CC BY 4.0): see LICENSE-CC-BY-4.0, or
-https://creativecommons.org/licenses/by/4.0/
