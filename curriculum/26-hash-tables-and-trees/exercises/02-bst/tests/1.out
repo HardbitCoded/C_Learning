@@ -1,0 +1,3 @@
+sorted: 1 3 6 8 10 (size 5, height 3)
+find 6: yes
+find 7: no

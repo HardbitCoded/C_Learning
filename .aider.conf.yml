@@ -1,0 +1,5 @@
+# Aider reads AGENTS.md as read-only context, so it follows the tutor rules.
+read:
+  - AGENTS.md
+  - PROGRESS.md
+auto-commits: false

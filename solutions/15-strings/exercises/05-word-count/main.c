@@ -1,0 +1,22 @@
+#include <ctype.h>
+#include <stdio.h>
+
+int main(void) {
+    int lines = 0, words = 0, chars = 0;
+    int in_word = 0;
+    int c;
+    while ((c = getchar()) != EOF) {
+        chars++;
+        if (c == '\n') {
+            lines++;
+        }
+        if (isspace(c)) {
+            in_word = 0;
+        } else if (!in_word) {
+            in_word = 1;
+            words++;
+        }
+    }
+    printf("lines: %d\nwords: %d\nchars: %d\n", lines, words, chars);
+    return 0;
+}

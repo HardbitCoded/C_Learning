@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tools/check.sh:*)",
+      "Bash(./tools/check.sh:*)",
+      "Bash(tools/verify-all.sh)",
+      "Bash(cc:*)",
+      "Bash(gcc:*)",
+      "Bash(clang:*)",
+      "Bash(make:*)"
+    ]
+  }
+}

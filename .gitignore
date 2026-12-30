@@ -1,0 +1,17 @@
+# Compiled programs and build output
+*.o
+*.out.txt
+a.out
+prog
+program
+/playground/*
+!/playground/README.md
+*.dSYM/
+# Editors / OS
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+# Local agent settings
+.claude/settings.local.json
+curriculum/20-multi-file-programs/exercises/*/stats

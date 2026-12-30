@@ -1,0 +1,14 @@
+name: verify
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  solutions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: All reference solutions pass, all starters compile
+        run: tools/verify-all.sh

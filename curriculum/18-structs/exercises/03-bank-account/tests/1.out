@@ -1,0 +1,3 @@
+deposit 100.00 -> ok, balance 100.00
+withdraw 30.00 -> ok, balance 70.00
+withdraw 500.00 -> refused, balance 70.00

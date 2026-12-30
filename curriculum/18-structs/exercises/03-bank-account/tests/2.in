@@ -1,0 +1,4 @@
+deposit -5
+withdraw 0
+deposit 10.5
+withdraw 10.5

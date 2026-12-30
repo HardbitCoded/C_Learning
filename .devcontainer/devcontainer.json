@@ -1,0 +1,24 @@
+{
+  "name": "C Learning",
+  "image": "mcr.microsoft.com/devcontainers/cpp:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {}
+  },
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y gdb valgrind && cc --version",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "ms-vscode.cpptools-extension-pack",
+        "bierner.markdown-mermaid"
+      ],
+      "settings": {
+        "editor.tabSize": 4,
+        "files.trimTrailingWhitespace": false
+      }
+    },
+    "codespaces": {
+      "openFiles": ["README.md", "curriculum/00-getting-started/README.md"]
+    }
+  }
+}

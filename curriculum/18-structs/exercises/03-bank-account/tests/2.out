@@ -1,0 +1,4 @@
+deposit -5.00 -> refused, balance 0.00
+withdraw 0.00 -> refused, balance 0.00
+deposit 10.50 -> ok, balance 10.50
+withdraw 10.50 -> ok, balance 0.00

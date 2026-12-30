@@ -1,0 +1,5 @@
+list: (length 0, sum 0)
+list: (length 0, sum 0)
+find 5: no
+list: 5 (length 1, sum 5)
+list: (length 0, sum 0)

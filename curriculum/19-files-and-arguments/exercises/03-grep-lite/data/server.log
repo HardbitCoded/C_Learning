@@ -1,0 +1,6 @@
+INFO server started
+WARN disk 80% full
+INFO user ada logged in
+ERROR disk full
+INFO user ada logged out
+ERROR cannot write file

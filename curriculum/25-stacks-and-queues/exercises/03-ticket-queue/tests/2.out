@@ -1,0 +1,13 @@
+nobody to serve
+queue:
+a joined (1 waiting)
+b joined (2 waiting)
+c joined (3 waiting)
+d joined (4 waiting)
+queue full, e rejected
+serving a
+serving b
+f joined (3 waiting)
+g joined (4 waiting)
+queue full, h rejected
+queue: c d f g

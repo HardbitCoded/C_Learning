@@ -1,0 +1,4 @@
+list: 1 2 3 (length 3, sum 6)
+list: 3 2 1 (length 3, sum 6)
+list: 3 1 (length 2, sum 4)
+find 3: yes
